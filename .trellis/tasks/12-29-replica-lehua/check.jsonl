@@ -1,0 +1,3 @@
+{"file": ".trellis/spec/frontend/quality.md", "reason": "实现后按前端质量清单检查"}
+{"file": ".trellis/spec/shared/code-quality.md", "reason": "检查新增代码的空值与类型安全"}
+{"file": ".trellis/tasks/12-29-replica-lehua/research/live-site-verification.md", "reason": "对照线上缺陷确认修复范围"}

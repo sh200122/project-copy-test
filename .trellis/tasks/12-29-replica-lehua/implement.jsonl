@@ -1,0 +1,4 @@
+{"file": ".trellis/spec/frontend/components.md", "reason": "复刻后仍按 Server/Client 组件边界改 Header、Cart、定制器"}
+{"file": ".trellis/spec/shared/code-quality.md", "reason": "实现时遵守空值检查与禁止非空断言"}
+{"file": ".trellis/spec/guides/pre-implementation-checklist.md", "reason": "开始改代码前核对常量、链接与状态归属"}
+{"file": ".trellis/tasks/12-29-replica-lehua/research/live-site-verification.md", "reason": "线上缺陷与源码锚点"}
